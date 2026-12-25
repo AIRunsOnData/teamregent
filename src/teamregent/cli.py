@@ -1,4 +1,4 @@
-"""Command line entry point. The command that opens the space comes later."""
+"""Command line entry point. The command that opens the workspace comes later."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from teamregent import __version__
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="teamregent",
-        description="One open space for all your Claude Code agents.",
+        description="The workspace for your Claude Code agents.",
     )
     parser.add_argument("--version", action="version", version=f"teamregent {__version__}")
     parser.parse_args(argv)

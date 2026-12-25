@@ -1,1 +1,1 @@
-"""The open space: agent boxes and their chats."""
+"""The workspace: agent boxes and their chats."""

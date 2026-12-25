@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "teamregent"
 version = "0.0.1"
-description = "One open space for all your Claude Code agents."
+description = "The workspace for your Claude Code agents."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]

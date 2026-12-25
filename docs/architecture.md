@@ -2,7 +2,7 @@
 
 Three parts, all on the user's computer.
 
-1. **Web screen:** the open space, the agent boxes and their chats.
+1. **Web screen:** the workspace, the agent boxes and their chats.
 2. **Local server:** saves agents, passes messages and streams replies.
 3. **Claude Code:** the user's own installation, one session per agent.
 

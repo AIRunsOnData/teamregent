@@ -1,9 +1,10 @@
 # TeamRegent™
 
-**One open space for all your Claude Code agents.** By [AI Runs on Data™](https://airunsondata.com).
+**The workspace for your Claude Code agents.** By [AI Runs on Data™](https://airunsondata.com).
 
-Several agent sessions soon become a list of tabs and old chats. TeamRegent puts each one in a
-small named box on one open screen. Click a box to chat, close it, and come back to it later.
+Running one AI agent is easy. Running five means switching between tabs, losing track of who is
+doing what, and copying results from one chat to the next. TeamRegent gives every agent a place in
+one workspace, where you can see the work, step in when needed and pass results along.
 
 > **Status: planning (v0.0.1).** The repository structure is in place; the project is being built.
 > Nothing below is released yet.
