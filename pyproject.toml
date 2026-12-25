@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "teamregent"
+version = "0.0.1"
+description = "One open space for all your Claude Code agents."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Rakesh Chaudhary", email = "hello@airunsondata.com" }]
+requires-python = ">=3.12"
+keywords = ["ai-agents", "claude-code", "agent-workspace", "multi-agent", "developer-tools"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+teamregent = "teamregent.cli:main"
+
+[project.urls]
+Homepage = "https://airunsondata.com/projects/teamregent/"
+Source = "https://github.com/AIRunsOnData/teamregent"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/teamregent"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
